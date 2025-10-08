@@ -1,0 +1,379 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    background: #000;
+    color: #fff;
+}
+
+button{
+    margin-top: 10px;
+    padding: 10px 20px;
+    color: #fff;
+    background: rgb(254, 188, 108);
+    transition: all ease 0.7s;
+    border: 1px solid rgb(245 196 136);
+}
+
+h2{
+    margin-top: 50px;
+    font-size: 40px;
+    text-align: center;
+}
+h2 span {
+   color: bisque;
+}
+h4{
+    font-size: 20px;
+    margin-top: 10px;
+}
+p{
+    text-align: justify;
+    line-height: 1.4;    
+    font-size: 16px;
+}
+
+button:hover{
+    border: 1px solid #fff;
+    background: #000;
+}
+h2{
+    margin-top: 50px;
+    font-size: 40px;
+    text-align: center;
+}
+h2 span {
+   color: bisque;
+}
+p{
+    font-size: 16px;
+    padding: 10px 0;
+    line-height: 1.4;    
+}
+.about-us{
+    margin-top: 50px;
+    width: 100%;
+}
+.about-section{
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+  
+}
+.about-us .about-image{
+    width: 470px;
+    height: 400px;
+}
+.about-us .about-image img{
+    width: 100%;
+    height: 100%;
+}
+.about-us .about-heading{
+    width: 470px;
+    height: 400px;
+    background: #5e5c5e;
+    display: flex;
+    align-items: center;
+}
+.about-us .about-heading .content{
+    padding: 20px;
+}
+.about-us .about-heading h3{
+   font-size: 25px;
+}
+.our-menu{
+    display: flex;
+    justify-content: center;
+    
+}
+.menu-card{
+    width: 1000px;
+    margin: 50px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+.card-item{
+    width: 300px;
+    height: 300px;
+    border: 1px solid #fff;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    transition: all ease-in 1.2s;
+}
+.card-item:hover{
+    background: #fff;
+    color: #000;
+}
+.menu-card img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+}
+
+.menu-card .card-body h4{
+font-size: 20px;
+ padding: 10px 0;
+}
+
+.menu-card .card-body h4 span{
+    font-size: 15px;
+}
+
+.our-product{
+    display: flex;
+    justify-content: center;
+}
+
+
+.product-card{
+    width: 1000px;
+    margin: 50px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+.product-item{
+    width: 300px;
+    height: 450px;
+    border: 1px solid #fff;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+    
+.product-icon-item{
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 20px;
+}
+
+.product-icon{
+    width: 30px;
+    height: 30px;
+    border: 1px solid #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.stars-icon{
+    color: burlywood;
+    line-height: 60px;
+    font-size: 15px;
+}
+
+.customer-card{
+    width: 1000px;
+    margin: 50px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+.customer-card-item{
+    width: 300px;
+    height: 320px;
+    padding: 10px;
+    border: 1px solid #fff;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    transition: all ease-in 1.2s;
+}
+.customer-card-item img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+}
+
+
+.footer{
+    margin-top: 50px;
+    background: #1c1b21;
+    width: 100%;
+    height: 200px;
+}
+.icons{
+    color: #fff;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+    line-height: 100px;
+}
+.icons i{
+    width: 50px;
+    height: 50px;
+    background: burlywood;
+    border-radius: 50%;
+    line-height: 50px;
+    justify-content: space-evenly;
+    margin: 5px;
+}
+.buttons{
+    background: #1c1b21;
+    justify-content: space-evenly;
+    align-items: center;
+    text-align: center;
+   
+}
+.buttons button{
+    background: #1c1b21;
+    color: #fff;
+    border: 1px solid #fff; 
+    padding: 5px 10px;
+    justify-content: space-evenly;
+    margin: 10px;
+}
+.text{
+    background: #1c1b21;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-top:30px ;
+}
+.text p{
+    color: #fff;
+}
+.text p span{
+    color: burlywood;
+}
+
+
+.contact{
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.contact-us{
+    background: #000;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.google-map iframe{
+    width: 470px;
+    height: 470px;
+}
+.content-form{
+    width: 470px;
+    height: 470px;
+    background: #1c1b21;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+}
+.setform{
+    width: 350px;
+    height: 50px;
+    border: 1px solid #fff;
+    margin: 20px;
+}
+.setform input[type="text"] {
+    border: none;
+    width: 90%;
+    height: 90%;
+    background: none;
+}
+.copy-right{
+    text-align: center;
+}
+
+@media screen and (max-width:1000px) {
+    .about-us .about-image{
+        width: 400px;
+        height: 350px;
+    }
+    .about-us .about-heading{
+        width: 400px;
+        height: 350px;
+    }
+}
+
+
+
+@media screen and (max-width:900px) {
+    .menu-icon{
+        display: block;
+    }
+    nav ul{
+        position: fixed;
+        width: 300px;
+        height: 80vh;
+        background: #4e4848;
+        top: 82px; right: -110%;
+        text-align: center;
+        transition: all ease 0.7s;
+    }
+    nav .show{
+        right: 0;
+    }
+    nav ul li{
+        margin: 20px;
+    }
+    nav ul li a{
+      display: block;
+      padding-top: 20px;
+    }
+    .banner .banner-heading h1{
+        font-size: 30px;
+    }
+    .card-item{
+        width: 250px;
+    }
+
+    .about-us .about-image{
+        width:  90%;
+        height: 450px;
+    }
+    .about-us .about-heading{
+        width: 90%;
+        height: 400px;
+    }
+    .about-us .about-heading{
+       
+      padding: 0;
+    }   
+    
+    .google-map iframe{
+        width: 400px;
+        height: 400px;
+    }
+
+    .content-form{
+        width: 400px;
+        height: 400px;
+    }
+}
+@media screen and (max-width: 600px) {
+    .card-item{
+        width: 90%;
+    }
+    .product-item{
+        width: 90%;
+    }
+
+    .google-map iframe{
+        width: 90%;
+      
+    }
+
+    .content-form{
+        width: 90%;
+      
+    }
+      
+}
